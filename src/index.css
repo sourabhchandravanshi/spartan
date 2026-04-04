@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-roboto: 'Roboto', sans-serif;
+  --color-spartan-red: #CE0E2D;
+}
+
+body {
+  font-family: var(--font-roboto);
+  background-color: #0a0a0a;
+  color: #f3f4f6;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #171717;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CE0E2D;
+}
+
+/* Global Typography Tokens */
+@layer components {
+  .type-section-label {
+    @apply text-[12px] uppercase tracking-[0.2em] text-[#CE0E2D] font-medium flex items-center gap-3;
+  }
+  
+  .type-main-heading {
+    font-size: clamp(48px, 8vw, 120px);
+    @apply font-black tracking-[-0.02em] text-white leading-[0.95] uppercase;
+  }
+  
+  .type-testimonial-text {
+    @apply text-[18px] text-white/70 leading-[1.6] max-w-[520px];
+  }
+  
+  .type-author-name {
+    @apply text-[16px] font-semibold text-white;
+  }
+  
+  .type-star-rating {
+    @apply text-[#CE0E2D] flex gap-1 drop-shadow-[0_0_8px_rgba(206,14,45,0.5)];
+  }
+  
+  .type-stat-label {
+    @apply text-[14px] uppercase tracking-[0.08em] font-bold text-gray-400;
+  }
+  
+  .type-stat-value {
+    @apply text-[32px] md:text-[40px] font-bold text-white leading-none;
+  }
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #ffffff, #9ca3af);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.spartan-gradient {
+  background: linear-gradient(135deg, #CE0E2D 0%, #8a001a 100%);
+}
